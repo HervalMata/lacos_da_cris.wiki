@@ -22,10 +22,12 @@ Imagens dos Produtos
 
    `php artisan make:seeder ProductPhotosSeeder`  
 
-   ProductPhotosTableSeeder
+   ProductPhotosTableSeeder  
    `$products = Product::all();`  
-   `$this->deleteAllPhotosInProductsPath();`  
-   `$products->each(function ($product) {});`  
+   `$this->deleteAllPhotosInProductsPath();` 
+   `$products->each(function ($product) use($self) {
+
+    });`    
 
    `$path = ProductPhoto::PRODUCTS_PATH;`  
    `\File::deleteDirectory(storage_path($path), true);`  
@@ -38,7 +40,8 @@ Imagens dos Produtos
 36 - Criando registro de imagens  
     ProductPhotosTableSeeder  
     `private function createPhotoDir(Product $product) {  
-       \File::makeDirectory()  
+       $path = ProductPhoto::photosPath($product->id);    
+       \File::makeDirectory($path, 0777, true );    
     }`  
 
    Model ProductPhoto  
@@ -46,3 +49,11 @@ Imagens dos Produtos
       $path = self::PRODUCTS_PATH;  
       return storage_path("{$path}/{$productID}");  
     }`  
+
+    ProductPhotosTableSeeder
+    `$products = Product::all();`  
+   `$this->deleteAllPhotosInProductsPath();` 
+   `$self = $this;`   
+   `$products->each(function ($product) use($self) {
+       $self->createPhotoDir($product);
+    });` 
