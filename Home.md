@@ -29,3 +29,6 @@ Imagens dos Produtos
 
    `$path = ProductPhoto::PRODUCTS_PATH;`  
    `\File::deleteDirectory(storage_path($path), true);`  
+
+    DatabaseSeeder  
+    `$this->call(ProductPhotosTableSeeder::class);`  
