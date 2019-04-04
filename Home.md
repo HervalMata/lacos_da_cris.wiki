@@ -34,3 +34,15 @@ Imagens dos Produtos
     `$this->call(ProductPhotosTableSeeder::class);`  
 
     `php artisan migrate:refresh --seed`  
+
+36 - Criando registro de imagens  
+    ProductPhotosTableSeeder  
+    `private function createPhotoDir(Product $product) {  
+       \File::makeDirectory()  
+    }`  
+
+   Model ProductPhoto
+   `public static function phothosPath($productId) {  
+      $path = self::PRODUCTS_PATH;  
+      return storage_path("{$path}/{$productID}");  
+    }`  
