@@ -5,4 +5,4 @@ Imagens dos Produtos
    CreateProductPhotoTable  
      `$table->string('file_name');`    
      `$table->string('product_id')->unsigned();`    
-     `$table->foreign('product_id`)->references('id')->on('products');`  
+     `$table->foreign('product_id')->references('id')->on('products');`  
