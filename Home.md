@@ -32,3 +32,5 @@ Imagens dos Produtos
 
     DatabaseSeeder  
     `$this->call(ProductPhotosTableSeeder::class);`  
+
+    `php artisan migrate:refresh --seed`  
