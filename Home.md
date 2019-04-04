@@ -8,4 +8,12 @@ Imagens dos Produtos
      `$table->foreign('product_id')->references('id')->on('products');`   
 
    Model ProductPhoto  
-   `protected $fillable = ['file_name', 'product_id'];`
+   `protected $fillable = ['file_name', 'product_id'];`  
+
+   Criar pasta storage/app/faker/product_phpotos  
+     copiar fotos para  esta pasta  
+
+35 - Preparando ambiente de upload falso de imagens  
+    
+   Model ProductPhoto   
+   `const DIR_PRODUCTS = products;`  
