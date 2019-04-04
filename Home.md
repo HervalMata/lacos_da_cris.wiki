@@ -6,3 +6,8 @@ Imagens dos Produtos
      `$table->string('file_name');`    
      `$table->string('product_id')->unsigned();`    
      `$table->foreign('product_id')->references('id')->on('products');`  
+
+   Deletar factory  
+
+   Model ProductPhoto  
+   `protected $fillable = ['file_name', 'product_id'];`
