@@ -3,6 +3,6 @@ Imagens dos Produtos
     `php artisan make:model Models/ProductPhoto -f -m -r`  
 
    CreateProductPhotoTable  
-     `$table->string('file_name`);`  
-     `$table->string('product_id`)->unsigned();`  
+     `$table->string('file_name`);`    
+     `$table->string('product_id`)->unsigned();`    
      `$table->foreign('product_id`)->references('id')->on('products');`  
