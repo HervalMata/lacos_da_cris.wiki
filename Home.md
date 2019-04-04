@@ -16,4 +16,6 @@ Imagens dos Produtos
 35 - Preparando ambiente de upload falso de imagens  
     
    Model ProductPhoto   
-   `const DIR_PRODUCTS = products;`  
+   `const BASE_PATH = 'app/public';`   
+   `const DIR_PRODUCTS = 'products';`  
+   `const PRODUCTS_PATH = self::BASE_PATH . '/' . self::DIR_PRODUCTS;`  
