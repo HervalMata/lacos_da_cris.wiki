@@ -19,3 +19,13 @@ Imagens dos Produtos
    `const BASE_PATH = 'app/public';`   
    `const DIR_PRODUCTS = 'products';`  
    `const PRODUCTS_PATH = self::BASE_PATH . '/' . self::DIR_PRODUCTS;`  
+
+   `php artisan make:seeder ProductPhotosSeeder`  
+
+   ProductPhotosTableSeeder
+   `$products = Product::all();`  
+   `$this->deleteAllPhotosInProductsPath();`  
+   `$products->each(function ($product) {});`  
+
+   `$path = ProductPhoto::PRODUCTS_PATH;`  
+   `\File::deleteDirectory(storage_path($path), true);`  
