@@ -42,7 +42,7 @@ Imagens dos Produtos
     }`  
 
    Model ProductPhoto  
-   `public static function phothosPath($productId) {  
+   `public static function phothosPath($productId) {    
       $path = self::PRODUCTS_PATH;  
       return storage_path("{$path}/{$productID}");  
     }`  
